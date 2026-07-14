@@ -1,0 +1,16 @@
+*.iml
+.gradle
+.idea
+.DS_Store
+build
+captures
+.externalNativeBuild
+.cxx
+local.properties
+xcuserdata
+.kotlin
+# Signing keys and publishing credentials
+*.gpg
+sonatype_central.txt
+*.token
+secring.*

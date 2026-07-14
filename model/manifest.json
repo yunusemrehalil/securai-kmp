@@ -1,0 +1,59 @@
+{
+  "format": "securai-export-manifest/1",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.0.2",
+    "mediapipe": "0.10.35",
+    "interpreter_runtime": "ai-edge-litert 2.1.6",
+    "seed": 20260714
+  },
+  "input": {
+    "file": "xss_model.tflite",
+    "sha256": "5cbc54d2bd52daa69f96bac6efc60cf884a574d9bdfba12814e0979b967e5f23",
+    "size": 795338
+  },
+  "config": {
+    "delim_regex_pattern": "[^\\w\\']+",
+    "regex_semantics": "RE2 \\w is ASCII-only; replicated in Python with re.ASCII",
+    "case_sensitive": true,
+    "vocab_size": 10003,
+    "embed_dim": 16,
+    "seq_len": 256,
+    "num_classes": 2,
+    "labels": [
+      "0",
+      "1"
+    ],
+    "pad_id": 0,
+    "start_id": 1,
+    "unknown_id": 2
+  },
+  "gates": {
+    "gate_a_graph": {
+      "cases": 103,
+      "max_abs_diff": 1.1920928955078125e-07
+    },
+    "gate_b_tokenizer": {
+      "cases": 15,
+      "max_abs_diff": 1.1920928955078125e-07
+    },
+    "gate_c_artifacts": {
+      "cases": 25,
+      "max_abs_diff": 1.1920928955078125e-07
+    }
+  },
+  "outputs": {
+    "model.bin": {
+      "sha256": "adb551b622637c30754609bd08c8ccc4835a2777d7d1e59ffac9dea313e26b58",
+      "size": 641437
+    },
+    "vocab.txt": {
+      "sha256": "ee09d5af3c1c80d97a1ddcc17e97c71f253f38716adfff336a40676da615d93d",
+      "size": 150511
+    },
+    "fixtures.json": {
+      "sha256": "bd489f0e0d6f5a50c6db34a3df66b35dec6c097a040c75ed5073c615d41a88b2",
+      "size": 25102
+    }
+  }
+}

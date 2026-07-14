@@ -1,0 +1,101 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, iosX64, linuxX64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yunusemrehalil:securai-core>
+final enum class io.github.yunusemrehalil.securai.core/Field : kotlin/Enum<io.github.yunusemrehalil.securai.core/Field> { // io.github.yunusemrehalil.securai.core/Field|null[0]
+    enum entry ALL // io.github.yunusemrehalil.securai.core/Field.ALL|null[0]
+    enum entry BODY // io.github.yunusemrehalil.securai.core/Field.BODY|null[0]
+    enum entry HEADER // io.github.yunusemrehalil.securai.core/Field.HEADER|null[0]
+    enum entry PARAM // io.github.yunusemrehalil.securai.core/Field.PARAM|null[0]
+
+    final val entries // io.github.yunusemrehalil.securai.core/Field.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yunusemrehalil.securai.core/Field> // io.github.yunusemrehalil.securai.core/Field.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yunusemrehalil.securai.core/Field // io.github.yunusemrehalil.securai.core/Field.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yunusemrehalil.securai.core/Field> // io.github.yunusemrehalil.securai.core/Field.values|values#static(){}[0]
+}
+
+abstract fun interface io.github.yunusemrehalil.securai.core/SecuraiLogger { // io.github.yunusemrehalil.securai.core/SecuraiLogger|null[0]
+    abstract fun log(kotlin/String) // io.github.yunusemrehalil.securai.core/SecuraiLogger.log|log(kotlin.String){}[0]
+
+    final object Companion { // io.github.yunusemrehalil.securai.core/SecuraiLogger.Companion|null[0]
+        final val None // io.github.yunusemrehalil.securai.core/SecuraiLogger.Companion.None|{}None[0]
+            final fun <get-None>(): io.github.yunusemrehalil.securai.core/SecuraiLogger // io.github.yunusemrehalil.securai.core/SecuraiLogger.Companion.None.<get-None>|<get-None>(){}[0]
+    }
+}
+
+abstract interface io.github.yunusemrehalil.securai.core/TextClassifier { // io.github.yunusemrehalil.securai.core/TextClassifier|null[0]
+    abstract fun classify(kotlin/String): io.github.yunusemrehalil.securai.core/Classification // io.github.yunusemrehalil.securai.core/TextClassifier.classify|classify(kotlin.String){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/Classification { // io.github.yunusemrehalil.securai.core/Classification|null[0]
+    constructor <init>(kotlin/Float, kotlin/Boolean) // io.github.yunusemrehalil.securai.core/Classification.<init>|<init>(kotlin.Float;kotlin.Boolean){}[0]
+
+    final val isThreat // io.github.yunusemrehalil.securai.core/Classification.isThreat|{}isThreat[0]
+        final fun <get-isThreat>(): kotlin/Boolean // io.github.yunusemrehalil.securai.core/Classification.isThreat.<get-isThreat>|<get-isThreat>(){}[0]
+    final val threatScore // io.github.yunusemrehalil.securai.core/Classification.threatScore|{}threatScore[0]
+        final fun <get-threatScore>(): kotlin/Float // io.github.yunusemrehalil.securai.core/Classification.threatScore.<get-threatScore>|<get-threatScore>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yunusemrehalil.securai.core/Classification.toString|toString(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/InspectionResult { // io.github.yunusemrehalil.securai.core/InspectionResult|null[0]
+    constructor <init>(kotlin/Boolean, kotlin/Boolean, io.github.yunusemrehalil.securai.core/Field?, kotlin/String?) // io.github.yunusemrehalil.securai.core/InspectionResult.<init>|<init>(kotlin.Boolean;kotlin.Boolean;io.github.yunusemrehalil.securai.core.Field?;kotlin.String?){}[0]
+
+    final val error // io.github.yunusemrehalil.securai.core/InspectionResult.error|{}error[0]
+        final fun <get-error>(): kotlin/Boolean // io.github.yunusemrehalil.securai.core/InspectionResult.error.<get-error>|<get-error>(){}[0]
+    final val offendingField // io.github.yunusemrehalil.securai.core/InspectionResult.offendingField|{}offendingField[0]
+        final fun <get-offendingField>(): io.github.yunusemrehalil.securai.core/Field? // io.github.yunusemrehalil.securai.core/InspectionResult.offendingField.<get-offendingField>|<get-offendingField>(){}[0]
+    final val offendingValue // io.github.yunusemrehalil.securai.core/InspectionResult.offendingValue|{}offendingValue[0]
+        final fun <get-offendingValue>(): kotlin/String? // io.github.yunusemrehalil.securai.core/InspectionResult.offendingValue.<get-offendingValue>|<get-offendingValue>(){}[0]
+    final val threat // io.github.yunusemrehalil.securai.core/InspectionResult.threat|{}threat[0]
+        final fun <get-threat>(): kotlin/Boolean // io.github.yunusemrehalil.securai.core/InspectionResult.threat.<get-threat>|<get-threat>(){}[0]
+
+    final fun toString(): kotlin/String // io.github.yunusemrehalil.securai.core/InspectionResult.toString|toString(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/RequestInspector { // io.github.yunusemrehalil.securai.core/RequestInspector|null[0]
+    constructor <init>(io.github.yunusemrehalil.securai.core/TextClassifier, io.github.yunusemrehalil.securai.core/SecuraiPolicy = ...) // io.github.yunusemrehalil.securai.core/RequestInspector.<init>|<init>(io.github.yunusemrehalil.securai.core.TextClassifier;io.github.yunusemrehalil.securai.core.SecuraiPolicy){}[0]
+
+    final fun inspect(io.github.yunusemrehalil.securai.core/SecuraiRequest, kotlin.collections/Set<io.github.yunusemrehalil.securai.core/Field>): io.github.yunusemrehalil.securai.core/InspectionResult // io.github.yunusemrehalil.securai.core/RequestInspector.inspect|inspect(io.github.yunusemrehalil.securai.core.SecuraiRequest;kotlin.collections.Set<io.github.yunusemrehalil.securai.core.Field>){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/SecuraiPolicy { // io.github.yunusemrehalil.securai.core/SecuraiPolicy|null[0]
+    constructor <init>(kotlin/Boolean = ..., kotlin/Long = ..., io.github.yunusemrehalil.securai.core/SecuraiLogger = ...) // io.github.yunusemrehalil.securai.core/SecuraiPolicy.<init>|<init>(kotlin.Boolean;kotlin.Long;io.github.yunusemrehalil.securai.core.SecuraiLogger){}[0]
+
+    final val failClosed // io.github.yunusemrehalil.securai.core/SecuraiPolicy.failClosed|{}failClosed[0]
+        final fun <get-failClosed>(): kotlin/Boolean // io.github.yunusemrehalil.securai.core/SecuraiPolicy.failClosed.<get-failClosed>|<get-failClosed>(){}[0]
+    final val logger // io.github.yunusemrehalil.securai.core/SecuraiPolicy.logger|{}logger[0]
+        final fun <get-logger>(): io.github.yunusemrehalil.securai.core/SecuraiLogger // io.github.yunusemrehalil.securai.core/SecuraiPolicy.logger.<get-logger>|<get-logger>(){}[0]
+    final val maxBodyBytes // io.github.yunusemrehalil.securai.core/SecuraiPolicy.maxBodyBytes|{}maxBodyBytes[0]
+        final fun <get-maxBodyBytes>(): kotlin/Long // io.github.yunusemrehalil.securai.core/SecuraiPolicy.maxBodyBytes.<get-maxBodyBytes>|<get-maxBodyBytes>(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/SecuraiRequest { // io.github.yunusemrehalil.securai.core/SecuraiRequest|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin.collections/Map<kotlin/String, kotlin.collections/List<kotlin/String>> = ..., kotlin.collections/Map<kotlin/String, kotlin.collections/List<kotlin/String>> = ...) // io.github.yunusemrehalil.securai.core/SecuraiRequest.<init>|<init>(kotlin.String?;kotlin.collections.Map<kotlin.String,kotlin.collections.List<kotlin.String>>;kotlin.collections.Map<kotlin.String,kotlin.collections.List<kotlin.String>>){}[0]
+
+    final val body // io.github.yunusemrehalil.securai.core/SecuraiRequest.body|{}body[0]
+        final fun <get-body>(): kotlin/String? // io.github.yunusemrehalil.securai.core/SecuraiRequest.body.<get-body>|<get-body>(){}[0]
+    final val headers // io.github.yunusemrehalil.securai.core/SecuraiRequest.headers|{}headers[0]
+        final fun <get-headers>(): kotlin.collections/Map<kotlin/String, kotlin.collections/List<kotlin/String>> // io.github.yunusemrehalil.securai.core/SecuraiRequest.headers.<get-headers>|<get-headers>(){}[0]
+    final val queryParams // io.github.yunusemrehalil.securai.core/SecuraiRequest.queryParams|{}queryParams[0]
+        final fun <get-queryParams>(): kotlin.collections/Map<kotlin/String, kotlin.collections/List<kotlin/String>> // io.github.yunusemrehalil.securai.core/SecuraiRequest.queryParams.<get-queryParams>|<get-queryParams>(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.core/XssClassifier : io.github.yunusemrehalil.securai.core/TextClassifier { // io.github.yunusemrehalil.securai.core/XssClassifier|null[0]
+    constructor <init>(kotlin/Float = ...) // io.github.yunusemrehalil.securai.core/XssClassifier.<init>|<init>(kotlin.Float){}[0]
+
+    final val threshold // io.github.yunusemrehalil.securai.core/XssClassifier.threshold|{}threshold[0]
+        final fun <get-threshold>(): kotlin/Float // io.github.yunusemrehalil.securai.core/XssClassifier.threshold.<get-threshold>|<get-threshold>(){}[0]
+
+    final fun classify(kotlin/String): io.github.yunusemrehalil.securai.core/Classification // io.github.yunusemrehalil.securai.core/XssClassifier.classify|classify(kotlin.String){}[0]
+
+    final object Companion { // io.github.yunusemrehalil.securai.core/XssClassifier.Companion|null[0]
+        final val DEFAULT_THRESHOLD // io.github.yunusemrehalil.securai.core/XssClassifier.Companion.DEFAULT_THRESHOLD|{}DEFAULT_THRESHOLD[0]
+            final fun <get-DEFAULT_THRESHOLD>(): kotlin/Float // io.github.yunusemrehalil.securai.core/XssClassifier.Companion.DEFAULT_THRESHOLD.<get-DEFAULT_THRESHOLD>|<get-DEFAULT_THRESHOLD>(){}[0]
+    }
+}

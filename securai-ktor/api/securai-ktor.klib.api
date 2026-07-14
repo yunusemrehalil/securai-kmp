@@ -1,0 +1,96 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, iosX64, linuxX64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.yunusemrehalil:securai-ktor>
+final enum class io.github.yunusemrehalil.securai.ktor/SecuraiMode : kotlin/Enum<io.github.yunusemrehalil.securai.ktor/SecuraiMode> { // io.github.yunusemrehalil.securai.ktor/SecuraiMode|null[0]
+    enum entry BLOCK // io.github.yunusemrehalil.securai.ktor/SecuraiMode.BLOCK|null[0]
+    enum entry THROW // io.github.yunusemrehalil.securai.ktor/SecuraiMode.THROW|null[0]
+
+    final val entries // io.github.yunusemrehalil.securai.ktor/SecuraiMode.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.yunusemrehalil.securai.ktor/SecuraiMode> // io.github.yunusemrehalil.securai.ktor/SecuraiMode.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.yunusemrehalil.securai.ktor/SecuraiMode // io.github.yunusemrehalil.securai.ktor/SecuraiMode.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.yunusemrehalil.securai.ktor/SecuraiMode> // io.github.yunusemrehalil.securai.ktor/SecuraiMode.values|values#static(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.ktor/DeniedContext { // io.github.yunusemrehalil.securai.ktor/DeniedContext|null[0]
+    constructor <init>(io.ktor.http/HttpMethod, io.ktor.http/Url, io.github.yunusemrehalil.securai.core/InspectionResult) // io.github.yunusemrehalil.securai.ktor/DeniedContext.<init>|<init>(io.ktor.http.HttpMethod;io.ktor.http.Url;io.github.yunusemrehalil.securai.core.InspectionResult){}[0]
+
+    final val method // io.github.yunusemrehalil.securai.ktor/DeniedContext.method|{}method[0]
+        final fun <get-method>(): io.ktor.http/HttpMethod // io.github.yunusemrehalil.securai.ktor/DeniedContext.method.<get-method>|<get-method>(){}[0]
+    final val result // io.github.yunusemrehalil.securai.ktor/DeniedContext.result|{}result[0]
+        final fun <get-result>(): io.github.yunusemrehalil.securai.core/InspectionResult // io.github.yunusemrehalil.securai.ktor/DeniedContext.result.<get-result>|<get-result>(){}[0]
+    final val url // io.github.yunusemrehalil.securai.ktor/DeniedContext.url|{}url[0]
+        final fun <get-url>(): io.ktor.http/Url // io.github.yunusemrehalil.securai.ktor/DeniedContext.url.<get-url>|<get-url>(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.ktor/DeniedResponse { // io.github.yunusemrehalil.securai.ktor/DeniedResponse|null[0]
+    constructor <init>(io.ktor.http/HttpStatusCode = ..., io.ktor.http/Headers = ..., kotlin/ByteArray = ...) // io.github.yunusemrehalil.securai.ktor/DeniedResponse.<init>|<init>(io.ktor.http.HttpStatusCode;io.ktor.http.Headers;kotlin.ByteArray){}[0]
+
+    final val body // io.github.yunusemrehalil.securai.ktor/DeniedResponse.body|{}body[0]
+        final fun <get-body>(): kotlin/ByteArray // io.github.yunusemrehalil.securai.ktor/DeniedResponse.body.<get-body>|<get-body>(){}[0]
+    final val headers // io.github.yunusemrehalil.securai.ktor/DeniedResponse.headers|{}headers[0]
+        final fun <get-headers>(): io.ktor.http/Headers // io.github.yunusemrehalil.securai.ktor/DeniedResponse.headers.<get-headers>|<get-headers>(){}[0]
+    final val status // io.github.yunusemrehalil.securai.ktor/DeniedResponse.status|{}status[0]
+        final fun <get-status>(): io.ktor.http/HttpStatusCode // io.github.yunusemrehalil.securai.ktor/DeniedResponse.status.<get-status>|<get-status>(){}[0]
+
+    final object Companion // io.github.yunusemrehalil.securai.ktor/DeniedResponse.Companion|null[0]
+}
+
+final class io.github.yunusemrehalil.securai.ktor/SecuraiBlockedException : kotlin/RuntimeException { // io.github.yunusemrehalil.securai.ktor/SecuraiBlockedException|null[0]
+    constructor <init>(io.github.yunusemrehalil.securai.ktor/DeniedContext) // io.github.yunusemrehalil.securai.ktor/SecuraiBlockedException.<init>|<init>(io.github.yunusemrehalil.securai.ktor.DeniedContext){}[0]
+
+    final val context // io.github.yunusemrehalil.securai.ktor/SecuraiBlockedException.context|{}context[0]
+        final fun <get-context>(): io.github.yunusemrehalil.securai.ktor/DeniedContext // io.github.yunusemrehalil.securai.ktor/SecuraiBlockedException.context.<get-context>|<get-context>(){}[0]
+}
+
+final class io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig { // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig|null[0]
+    constructor <init>() // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.<init>|<init>(){}[0]
+
+    final var classifier // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.classifier|{}classifier[0]
+        final fun <get-classifier>(): io.github.yunusemrehalil.securai.core/TextClassifier? // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.classifier.<get-classifier>|<get-classifier>(){}[0]
+        final fun <set-classifier>(io.github.yunusemrehalil.securai.core/TextClassifier?) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.classifier.<set-classifier>|<set-classifier>(io.github.yunusemrehalil.securai.core.TextClassifier?){}[0]
+    final var failClosed // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.failClosed|{}failClosed[0]
+        final fun <get-failClosed>(): kotlin/Boolean // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.failClosed.<get-failClosed>|<get-failClosed>(){}[0]
+        final fun <set-failClosed>(kotlin/Boolean) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.failClosed.<set-failClosed>|<set-failClosed>(kotlin.Boolean){}[0]
+    final var inspectAllRequests // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.inspectAllRequests|{}inspectAllRequests[0]
+        final fun <get-inspectAllRequests>(): kotlin/Boolean // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.inspectAllRequests.<get-inspectAllRequests>|<get-inspectAllRequests>(){}[0]
+        final fun <set-inspectAllRequests>(kotlin/Boolean) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.inspectAllRequests.<set-inspectAllRequests>|<set-inspectAllRequests>(kotlin.Boolean){}[0]
+    final var logger // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.logger|{}logger[0]
+        final fun <get-logger>(): io.github.yunusemrehalil.securai.core/SecuraiLogger // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.logger.<get-logger>|<get-logger>(){}[0]
+        final fun <set-logger>(io.github.yunusemrehalil.securai.core/SecuraiLogger) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.logger.<set-logger>|<set-logger>(io.github.yunusemrehalil.securai.core.SecuraiLogger){}[0]
+    final var maxBodyBytes // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.maxBodyBytes|{}maxBodyBytes[0]
+        final fun <get-maxBodyBytes>(): kotlin/Long // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.maxBodyBytes.<get-maxBodyBytes>|<get-maxBodyBytes>(){}[0]
+        final fun <set-maxBodyBytes>(kotlin/Long) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.maxBodyBytes.<set-maxBodyBytes>|<set-maxBodyBytes>(kotlin.Long){}[0]
+    final var mode // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.mode|{}mode[0]
+        final fun <get-mode>(): io.github.yunusemrehalil.securai.ktor/SecuraiMode // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.mode.<get-mode>|<get-mode>(){}[0]
+        final fun <set-mode>(io.github.yunusemrehalil.securai.ktor/SecuraiMode) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.mode.<set-mode>|<set-mode>(io.github.yunusemrehalil.securai.ktor.SecuraiMode){}[0]
+    final var onDenied // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.onDenied|{}onDenied[0]
+        final fun <get-onDenied>(): kotlin/Function1<io.github.yunusemrehalil.securai.ktor/DeniedContext, io.github.yunusemrehalil.securai.ktor/DeniedResponse> // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.onDenied.<get-onDenied>|<get-onDenied>(){}[0]
+        final fun <set-onDenied>(kotlin/Function1<io.github.yunusemrehalil.securai.ktor/DeniedContext, io.github.yunusemrehalil.securai.ktor/DeniedResponse>) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.onDenied.<set-onDenied>|<set-onDenied>(kotlin.Function1<io.github.yunusemrehalil.securai.ktor.DeniedContext,io.github.yunusemrehalil.securai.ktor.DeniedResponse>){}[0]
+    final var threshold // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.threshold|{}threshold[0]
+        final fun <get-threshold>(): kotlin/Float // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.threshold.<get-threshold>|<get-threshold>(){}[0]
+        final fun <set-threshold>(kotlin/Float) // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.threshold.<set-threshold>|<set-threshold>(kotlin.Float){}[0]
+
+    final object Companion { // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.Companion|null[0]
+        final val DEFAULT_MAX_BODY_BYTES // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.Companion.DEFAULT_MAX_BODY_BYTES|{}DEFAULT_MAX_BODY_BYTES[0]
+            final fun <get-DEFAULT_MAX_BODY_BYTES>(): kotlin/Long // io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig.Companion.DEFAULT_MAX_BODY_BYTES.<get-DEFAULT_MAX_BODY_BYTES>|<get-DEFAULT_MAX_BODY_BYTES>(){}[0]
+    }
+}
+
+final class io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig { // io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig|null[0]
+    constructor <init>() // io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig.<init>|<init>(){}[0]
+
+    final var fields // io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig.fields|{}fields[0]
+        final fun <get-fields>(): kotlin.collections/Set<io.github.yunusemrehalil.securai.core/Field> // io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig.fields.<get-fields>|<get-fields>(){}[0]
+        final fun <set-fields>(kotlin.collections/Set<io.github.yunusemrehalil.securai.core/Field>) // io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig.fields.<set-fields>|<set-fields>(kotlin.collections.Set<io.github.yunusemrehalil.securai.core.Field>){}[0]
+}
+
+final val io.github.yunusemrehalil.securai.ktor/Securai // io.github.yunusemrehalil.securai.ktor/Securai|{}Securai[0]
+    final fun <get-Securai>(): io.ktor.client.plugins.api/ClientPlugin<io.github.yunusemrehalil.securai.ktor/SecuraiPluginConfig> // io.github.yunusemrehalil.securai.ktor/Securai.<get-Securai>|<get-Securai>(){}[0]
+
+final fun (io.ktor.client.request/HttpRequestBuilder).io.github.yunusemrehalil.securai.ktor/secured(kotlin/Function1<io.github.yunusemrehalil.securai.ktor/SecuredRequestConfig, kotlin/Unit> = ...) // io.github.yunusemrehalil.securai.ktor/secured|secured@io.ktor.client.request.HttpRequestBuilder(kotlin.Function1<io.github.yunusemrehalil.securai.ktor.SecuredRequestConfig,kotlin.Unit>){}[0]

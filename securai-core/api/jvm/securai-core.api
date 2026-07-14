@@ -1,0 +1,76 @@
+public final class io/github/yunusemrehalil/securai/core/Classification {
+	public fun <init> (FZ)V
+	public final fun getThreatScore ()F
+	public final fun isThreat ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yunusemrehalil/securai/core/Field : java/lang/Enum {
+	public static final field ALL Lio/github/yunusemrehalil/securai/core/Field;
+	public static final field BODY Lio/github/yunusemrehalil/securai/core/Field;
+	public static final field HEADER Lio/github/yunusemrehalil/securai/core/Field;
+	public static final field PARAM Lio/github/yunusemrehalil/securai/core/Field;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yunusemrehalil/securai/core/Field;
+	public static fun values ()[Lio/github/yunusemrehalil/securai/core/Field;
+}
+
+public final class io/github/yunusemrehalil/securai/core/InspectionResult {
+	public fun <init> (ZZLio/github/yunusemrehalil/securai/core/Field;Ljava/lang/String;)V
+	public final fun getError ()Z
+	public final fun getOffendingField ()Lio/github/yunusemrehalil/securai/core/Field;
+	public final fun getOffendingValue ()Ljava/lang/String;
+	public final fun getThreat ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/yunusemrehalil/securai/core/RequestInspector {
+	public fun <init> (Lio/github/yunusemrehalil/securai/core/TextClassifier;Lio/github/yunusemrehalil/securai/core/SecuraiPolicy;)V
+	public synthetic fun <init> (Lio/github/yunusemrehalil/securai/core/TextClassifier;Lio/github/yunusemrehalil/securai/core/SecuraiPolicy;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun inspect (Lio/github/yunusemrehalil/securai/core/SecuraiRequest;Ljava/util/Set;)Lio/github/yunusemrehalil/securai/core/InspectionResult;
+}
+
+public abstract interface class io/github/yunusemrehalil/securai/core/SecuraiLogger {
+	public static final field Companion Lio/github/yunusemrehalil/securai/core/SecuraiLogger$Companion;
+	public abstract fun log (Ljava/lang/String;)V
+}
+
+public final class io/github/yunusemrehalil/securai/core/SecuraiLogger$Companion {
+	public final fun getNone ()Lio/github/yunusemrehalil/securai/core/SecuraiLogger;
+}
+
+public final class io/github/yunusemrehalil/securai/core/SecuraiPolicy {
+	public fun <init> ()V
+	public fun <init> (ZJLio/github/yunusemrehalil/securai/core/SecuraiLogger;)V
+	public synthetic fun <init> (ZJLio/github/yunusemrehalil/securai/core/SecuraiLogger;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getFailClosed ()Z
+	public final fun getLogger ()Lio/github/yunusemrehalil/securai/core/SecuraiLogger;
+	public final fun getMaxBodyBytes ()J
+}
+
+public final class io/github/yunusemrehalil/securai/core/SecuraiRequest {
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBody ()Ljava/lang/String;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getQueryParams ()Ljava/util/Map;
+}
+
+public abstract interface class io/github/yunusemrehalil/securai/core/TextClassifier {
+	public abstract fun classify (Ljava/lang/String;)Lio/github/yunusemrehalil/securai/core/Classification;
+}
+
+public final class io/github/yunusemrehalil/securai/core/XssClassifier : io/github/yunusemrehalil/securai/core/TextClassifier {
+	public static final field Companion Lio/github/yunusemrehalil/securai/core/XssClassifier$Companion;
+	public fun <init> ()V
+	public fun <init> (F)V
+	public synthetic fun <init> (FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun classify (Ljava/lang/String;)Lio/github/yunusemrehalil/securai/core/Classification;
+	public final fun getThreshold ()F
+}
+
+public final class io/github/yunusemrehalil/securai/core/XssClassifier$Companion {
+	public final fun getDEFAULT_THRESHOLD ()F
+}
+

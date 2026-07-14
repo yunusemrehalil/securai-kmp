@@ -1,0 +1,73 @@
+public final class io/github/yunusemrehalil/securai/ktor/DeniedContext {
+	public fun <init> (Lio/ktor/http/HttpMethod;Lio/ktor/http/Url;Lio/github/yunusemrehalil/securai/core/InspectionResult;)V
+	public final fun getMethod ()Lio/ktor/http/HttpMethod;
+	public final fun getResult ()Lio/github/yunusemrehalil/securai/core/InspectionResult;
+	public final fun getUrl ()Lio/ktor/http/Url;
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/DeniedResponse {
+	public static final field Companion Lio/github/yunusemrehalil/securai/ktor/DeniedResponse$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/ktor/http/HttpStatusCode;Lio/ktor/http/Headers;[B)V
+	public synthetic fun <init> (Lio/ktor/http/HttpStatusCode;Lio/ktor/http/Headers;[BILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getBody ()[B
+	public final fun getHeaders ()Lio/ktor/http/Headers;
+	public final fun getStatus ()Lio/ktor/http/HttpStatusCode;
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/DeniedResponse$Companion {
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuraiBlockedException : java/lang/RuntimeException {
+	public fun <init> (Lio/github/yunusemrehalil/securai/ktor/DeniedContext;)V
+	public final fun getContext ()Lio/github/yunusemrehalil/securai/ktor/DeniedContext;
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuraiKt {
+	public static final fun getSecurai ()Lio/ktor/client/plugins/api/ClientPlugin;
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuraiMode : java/lang/Enum {
+	public static final field BLOCK Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;
+	public static final field THROW Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;
+	public static fun values ()[Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuraiPluginConfig {
+	public static final field Companion Lio/github/yunusemrehalil/securai/ktor/SecuraiPluginConfig$Companion;
+	public fun <init> ()V
+	public final fun getClassifier ()Lio/github/yunusemrehalil/securai/core/TextClassifier;
+	public final fun getFailClosed ()Z
+	public final fun getInspectAllRequests ()Z
+	public final fun getLogger ()Lio/github/yunusemrehalil/securai/core/SecuraiLogger;
+	public final fun getMaxBodyBytes ()J
+	public final fun getMode ()Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;
+	public final fun getOnDenied ()Lkotlin/jvm/functions/Function1;
+	public final fun getThreshold ()F
+	public final fun setClassifier (Lio/github/yunusemrehalil/securai/core/TextClassifier;)V
+	public final fun setFailClosed (Z)V
+	public final fun setInspectAllRequests (Z)V
+	public final fun setLogger (Lio/github/yunusemrehalil/securai/core/SecuraiLogger;)V
+	public final fun setMaxBodyBytes (J)V
+	public final fun setMode (Lio/github/yunusemrehalil/securai/ktor/SecuraiMode;)V
+	public final fun setOnDenied (Lkotlin/jvm/functions/Function1;)V
+	public final fun setThreshold (F)V
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuraiPluginConfig$Companion {
+	public final fun getDEFAULT_MAX_BODY_BYTES ()J
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuredRequestConfig {
+	public fun <init> ()V
+	public final fun getFields ()Ljava/util/Set;
+	public final fun setFields (Ljava/util/Set;)V
+}
+
+public final class io/github/yunusemrehalil/securai/ktor/SecuredRequestKt {
+	public static final fun secured (Lio/ktor/client/request/HttpRequestBuilder;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun secured$default (Lio/ktor/client/request/HttpRequestBuilder;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+}
+
